@@ -112,6 +112,7 @@ PostgreSQL · Redis · FastAPI · Next.js · Astro · Drizzle ORM · Prolog
 
 | Project | What it is | Links |
 |---|---|---|
+| **OCUNS Studio** | OCUNS CPU UNS Architecture simulator in a web browser | [Website](https://ocuns.gamopc.com.ar/) |
 | **Before GTA VI Timeline** | Timeline of major events between 2013 (GTA V launch) up to November 2026 (GTA VI launch), in static Astro + self-hosted S3 [Garage](https://git.deuxfleurs.fr/Deuxfleurs/garage) | [Website](https://gta6.gamopc.com.ar) |
 | **Physics I AI Agent** | RAG-based virtual tutor for 400+ UNS students. FastAPI, SymPy, custom WebUI, local LLMs and local physics calculation. | [Website](https://agente.fisica.uns.edu.ar) |
 | **ESP32 Homelab Telemetry** | Physical disk I/O monitor on an ESP32-C3 with a MAX7219 LED matrix. C (ESP-IDF), SPI. | Private |
